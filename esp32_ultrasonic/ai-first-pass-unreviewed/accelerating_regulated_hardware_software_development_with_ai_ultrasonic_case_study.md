@@ -12,7 +12,7 @@
 > 1. **Illustrative Example Only:** *This example is used strictly to illustrate an AI-assisted design control and documentation workflow. It is not a recommendation or practical reference design for an actual IVD fluidics subsystem.*
 > 2. **Unreviewed First-Pass Baseline:** *The artifacts produced in the companion tutorial represent raw, unreviewed first-pass AI outputs chained without manual intervention between stages. In follow-on articles in this series, we will audit, red-team, and update those exact baseline drafts step by step to demonstrate in detail why human engineering judgment is essential to produce accurate, compliant results.*
 
-> **How to Read This Series:** This overview walks through the **end-to-end engineering methodology, trade-offs, and human review gates** used to take a bench sensor prototype toward regulated documentation. If you want the **step-by-step circuit/code teardown, exact copy-paste prompts, and unreviewed baseline outputs** from the initial prompt chain, jump into the companion tutorial (`[INSERT LINK TO COMPANION TUTORIAL]`)—either alongside this article or right after finishing it.
+> **How to Read This Series:** This overview walks through the **end-to-end engineering methodology, trade-offs, and human review gates** used to take a bench sensor prototype toward regulated documentation. If you want the **step-by-step circuit/code teardown, exact copy-paste prompts, and unreviewed baseline outputs** from the initial prompt chain, jump into the companion tutorial —either alongside this article or right after finishing it.
 
 ## Introduction: Speed Without Cutting Corners
 
