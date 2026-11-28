@@ -6,7 +6,7 @@
 
 **Reference Example:** Hardening an ESP32 + HC-SR04 Ultrasonic Ranging Setup into an Advisory Reagent/Waste Level Sidecar for an In Vitro Diagnostic (IVD) Analyzer
 
-**Companion Guide:** *Hands-On ESP32 + HC-SR04 Walkthrough & Prompt Templates* (`[INSERT LINK TO COMPANION TUTORIAL]`)
+**Companion Guide:** *Hands-On ESP32 + HC-SR04 Walkthrough & Prompt Templates* 
 
 > **Scope & Experimental Baseline Note:**
 > 1. **Illustrative Example Only:** *This example is used strictly to illustrate an AI-assisted design control and documentation workflow. It is not a recommendation or practical reference design for an actual IVD fluidics subsystem.*
@@ -114,4 +114,4 @@ Using AI like Gemini to accelerate regulated hardware and software development w
 
 For teams building medical devices, IVD instruments, or safety-conscious embedded systems, that combination—**structured AI acceleration plus experienced human engineering judgment**—delivers both faster iteration and stronger audit readiness.
 
-**Next Step:** Ready to inspect the exact copy-paste prompt chain and the **unreviewed first-pass baseline outputs** from this run? Continue to the **\[Companion Tutorial: Hands-On ESP32 + HC-SR04 Walkthrough & Prompt Templates\]** (`[INSERT LINK TO COMPANION TUTORIAL]`)—and stay tuned for the follow-on articles where we apply human engineering review and red-teaming to see how each artifact evolves.
+**Next Step:** Ready to inspect the exact copy-paste prompt chain and the **unreviewed first-pass baseline outputs** from this run? Continue to the **\[Companion Tutorial: Hands-On ESP32 + HC-SR04 Walkthrough & Prompt Templates\]** —and stay tuned for the follow-on articles where we apply human engineering review and red-teaming to see how each artifact evolves.
